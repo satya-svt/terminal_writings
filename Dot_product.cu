@@ -3,7 +3,7 @@
 #include <chrono>
 #include <omp.h>
 #include <cuda.h>
-
+//edited
 using namespace std;
 
 __global__ void dotProductKernel(double *A, double *B, double *partial, int N)
